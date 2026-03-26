@@ -1,0 +1,12 @@
+[project]
+name = "wave"
+version = "0.1.0"
+description = "Real-time chat. No JavaScript framework."
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "apsw>=3.51.3.0",
+    "granian>=1.6.0",
+    "html-tags>=0.0.18",
+    "py-sse>=0.0.10",
+]
